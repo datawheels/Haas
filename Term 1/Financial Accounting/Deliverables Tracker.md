@@ -1,6 +1,6 @@
 # Financial Accounting (XMBA 202) — Deliverables Tracker
 
-**Last verified against live Canvas:** 2026-10-23
+**Last verified against live Canvas:** 2026-10-30
 **Sources:** `Block 1/XMBA202 - Financial Accounting - Syllabus - Fall 2026 - Dinova.pdf` (full class schedule, grading, final exam rules) + Canvas course 1554935 (assignment due dates, posted materials, announcements)
 
 ### How to read this file
@@ -11,11 +11,11 @@
 
 ---
 
-## 🔴 What's actually still open (as of 2026-10-23)
+## 🔴 What's actually still open (as of 2026-10-30)
 
 | Deliverable | Deadline | Counts toward (Option A / B) | Confirmed? |
 |---|---|---|---|
-| Team presentation — topic selection | "By end of Block 3" (~Oct 24) | Team presentation: 20% / 20% | Syllabus guidance, no hard Canvas deadline |
+| Team presentation — topic selection | "By end of Block 3" (~Oct 24, now passed) | Team presentation: 20% / 20% | Syllabus guidance only — there's no Canvas assignment tracking this, so it can't be confirmed done or not from Canvas; check with your team directly |
 | Short Quiz 3 (Block 3 topics) | **Wed Nov 11, 11:59pm** | Short quizzes: 10% / 0% | ✅ Canvas + syllabus |
 | Homework 3 (Block 3 topics) | **Wed Nov 11, 11:59pm** | Homework: 10% / 10% | ✅ Canvas + syllabus |
 | Team presentation — the live talk | **Sat Nov 14**, in class | Team presentation: 20% / 20% | ✅ Syllabus |
@@ -45,6 +45,11 @@ If skipping or doing poorly on the quizzes would hurt your average, Option B (wh
 | 10 | Sat 11/14 | **Team presentations** |
 
 **Correcting a mix-up**: an earlier pass had Class 8 and Class 9's topics backwards, and had filed the Boeing/Amazon/Celsius/Coca-Cola example files under Class 9 by assuming they were all "financial statement analysis" examples. Checking the actual Canvas page text directly showed: Boeing is explicitly introduced with Class 6's Liabilities slides (leverage topic); Amazon/Celsius/Coca-Cola are explicitly from the "Working capital management" team activity attached to Class 4; only Apple is actually Class 9's own content. All four have been moved to their correct folders.
+
+**New supplementary material posted 10/23** (both via instructor announcement, not tied to a specific numbered class):
+- A batch of debt/credit-market articles the instructor "showed in class" the day before (UST rates, Big Tech/hyperscaler debt issuance, CoreWeave and data-center bonds) — these followed Class 6's Liabilities/leverage session, so they're filed alongside Boeing in `Block 3/Class 6/`.
+- An optional, ungraded demo of using Claude to research a company (PureCycle) for financial analysis, explicitly offered as something to "test the process with other companies" — not course content tied to any class, filed in `Supplementary Materials/`.
+- Homework 2's answer key was also posted (`Block 2/XMBA 202 - Homework 2 - with answers.docx` + `.xlsx`) — useful for checking your already-submitted work, not a new deliverable.
 
 ## Final Exam — what to expect
 | Field | Detail |

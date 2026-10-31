@@ -1,6 +1,6 @@
 # Managerial Economics (XMBA 201A) — Deliverables Tracker
 
-**Last verified against live Canvas:** 2026-10-23
+**Last verified against live Canvas:** 2026-10-30
 **Sources:** `Block 1/XMBA201A_syllabus_2026.pdf` (full class schedule, grading weights, final exam rules) + Canvas course 1555302 (assignment due dates, posted materials, announcements)
 
 ### How to read this file
@@ -10,15 +10,18 @@
 
 ---
 
-## 🔴 What's actually still open (as of 2026-10-23)
+## 🔴 What's actually still open (as of 2026-10-30)
 
 | Deliverable | Deadline | Counts toward | Confirmed? |
 |---|---|---|---|
-| Problem Set 3 | Not yet posted | 30% *(Problem Sets category, shared across all of them — see note below)* | — |
+| **Problem Set 3** (`Block 3/EMBA_PS3.pdf`) | **Wed Nov 11, 11:59pm** | 30% *(Problem Sets category, shared across all of them — see note below)* | ✅ Canvas |
 | **Final Exam** | **Sat Nov 14, 8:30–11:30am** (in class) | 50% | ✅ Syllabus |
-| Problem Set 4 (if assigned) | Not yet posted — unclear if there even is one | Same category | — |
 
-**Note on the 30% Problem Sets figure:** the syllabus lists "Problem Sets: 30%" as one category covering all of them together — it does not say each individual problem set is worth 30% on its own. With 2–4 problem sets total, each one is roughly 7.5–15% depending on how many end up assigned.
+**There is no Problem Set 4.** The instructor's 10/25 announcement explicitly called PS3 "our last problem set" — the syllabus's "approximately every module" language had left this ambiguous, but it's now settled: 3 problem sets total, not 4.
+
+**⚠️ If you downloaded PS3 before Tue 10/27, re-download it.** The instructor posted a corrected version on 10/27 after an error was found in the original — the copy in `Block 3/EMBA_PS3.pdf` is the corrected one (verified via Canvas's `updated_at` timestamp, 2026-10-27).
+
+**Note on the 30% Problem Sets figure:** the syllabus lists "Problem Sets: 30%" as one category covering all of them together — it does not say each individual problem set is worth 30% on its own. With 3 problem sets total, each is roughly 10% on average (not necessarily split evenly).
 
 ---
 
@@ -38,7 +41,7 @@
 | 9 | Thu 11/12 | Sequential Games, Vertical Relationships, Firm Boundaries and Contracting | — |
 | — | **Sat 11/14, 8:30–11:30am** | **Final Exam** — the last class meeting, no separate lecture that day | — |
 
-**Class 6 slides are up** (EMBA_Lecture_6.pdf, posted 10/22, in `Block 3/Class 6/`). Classes 7/8 slides are still not posted.
+**All of Block 3's slides are now up**: Class 6 (`EMBA_Lecture_6.pdf`), Class 7 (`EMBA_Lecture_7.pdf`), and Class 8 (`EMBA_Lecture_8.pdf`) — Block 3 is fully complete. The Brand X case (Class 6) now also has an answers file (`Brand_X_answers.xls`).
 
 ## Supplementary (not graded)
 The GSI has posted weekly office-hours practice question sets (with solution notes for two of them) in `GSI Office Hours/` — useful for exam prep, not a deliverable with a deadline: Sep 30, Oct 7, Oct 14, and Oct 19 sessions so far. **Schedule note (confirmed 10/19 announcement):** GSI office hours are rescheduled to Mon 5:30–6:30pm during class-block weeks (Oct 19 and Nov 9 specifically called out).
@@ -66,10 +69,7 @@ The GSI has posted weekly office-hours practice question sets (with solution not
 
 ---
 
-## ❓ Watch list — not posted yet, but expected
-| Item | Status |
-|---|---|
-| Problem Set 3 | PS1 and PS2 each landed right at the start of the following module, so expect PS3 sometime between now and Nov 12, covering Block 3 material. Not posted as of 10/22. |
-| Problem Set 4 | Syllabus says problem sets are distributed "approximately every module" (4 modules total), but it's unclear whether a 4th one actually lands before the final exam. |
+## ❓ Watch list
+Nothing outstanding — Block 3 is fully posted, PS3 is confirmed as the last problem set, and the final exam's logistics (cheat-sheet, format) are confirmed. Only the final exam itself remains.
 
-Re-run the Canvas check (`haas-course-sync` skill) periodically to catch Problem Set 3/4 and the Block 3 lecture slides as they're posted.
+Re-run the Canvas check (`haas-course-sync` skill) periodically in case anything changes before Nov 14.
